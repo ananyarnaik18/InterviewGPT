@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="maskBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="50%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#maskBg)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" transform="translate(51.2, 51.2) scale(0.8)">
+    <path d="M256 144v224"/>
+    <path d="M256 168c-26-20-66-10-76 20-26 6-42 32-34 58-20 18-20 50 0 68-6 26 14 52 42 52 14 16 44 16 68 0"/>
+    <path d="M256 168c26-20 66-10 76 20 26 6 42 32 34 58 20 18 20 50 0 68 6 26-14 52-42 52-14 16-44 16-68 0"/>
+    <path d="M188 232h38l18-24"/>
+    <path d="M324 232h-38l-18-24"/>
+    <path d="M184 294h44l14 22"/>
+    <path d="M328 294h-44l-14 22"/>
+    <circle cx="188" cy="232" r="10" fill="#FFFFFF"/>
+    <circle cx="324" cy="232" r="10" fill="#FFFFFF"/>
+    <circle cx="184" cy="294" r="10" fill="#FFFFFF"/>
+    <circle cx="328" cy="294" r="10" fill="#FFFFFF"/>
+  </g>
+</svg>

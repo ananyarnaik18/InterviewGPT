@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">InterviewGPT</string>
+    <string name="title_activity_main">InterviewGPT</string>
+    <string name="package_name">com.interviewgpt.app</string>
+    <string name="custom_url_scheme">com.interviewgpt.app</string>
+</resources>
